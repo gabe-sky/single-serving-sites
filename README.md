@@ -1,6 +1,6 @@
 # Single-Serving Sites
 
-A single-serving site is a website composed of a single page with a dedicated domain name and which serves only one purpose. This site tries to list all the cool ones.
+A single-serving site is a website composed of a single page with a dedicated domain name and which serves only one purpose. [This site](https://singleservingsites.cool) tries to list all the cool ones.
 
 ## Contributing
 Feel free to [hit me up on Mastodon](https://mastodon.social/@huphtur) if you know a cool site that should be added.
